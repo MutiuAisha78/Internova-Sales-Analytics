@@ -1,2 +1,90 @@
-# Internova-Sales-Analytics
-A Power BI sales analytics project analysing sales performance, customer behaviour, trends and business opportunities for Internova.
+
+Internova Sales Analytics Dashboard
+
+Project Overview
+
+This project analyses Internova's sales performance and customer purchasing behaviour using Microsoft Power BI. The analysis examines revenue performance, product categories, customer segments, geographical distribution, purchasing patterns and shipping preferences to identify business trends and potential growth opportunities.
+
+Tools Used
+
+- Microsoft Power BI: Data visualisation, dashboard development and performance reporting.
+- Power Query: Data cleaning and transformation.
+- DAX: Calculated measures and key performance indicators (KPIs).
+
+Key Performance Indicators
+
+Metric| Result
+Total Sales| $2.26M
+Total Orders| 5K
+Average Order Value| $459.48
+Total Items Sold| 10K
+Total Customers| 793
+Repeat Customers| 780
+Repeat Customer Rate| 98.36%
+Average Sales per Customer| $2,850
+
+Dashboard Overview
+
+The dashboard consists of two analytical pages.
+
+1. Sales Analytics
+
+Examines overall sales performance across different dimensions, including:
+
+- Sales by product category and sub-category.
+- Sales distribution across cities.
+- Revenue contribution by customer segment.
+- Sales performance by shipping mode.
+- Quarterly sales trends.
+
+2. Customer Analytics
+
+Explores customer purchasing behaviour and geographical performance through:
+
+- Customer distribution by region.
+- Top-selling products by revenue.
+- Orders by product sub-category.
+- Orders by city and shipping mode.
+- Repeat-customer performance and average customer spending.
+
+Key Findings and Business Recommendations
+
+1. Customer Retention
+
+Finding: 780 out of 793 customers were repeat buyers, representing a 98.36% repeat-customer rate.
+
+Recommendation: Strengthen customer retention through tiered loyalty programmes, personalised promotions and referral incentives. Use product bundling and cross-selling to increase average order value.
+
+2. Product Category Performance
+
+Finding: Technology generated approximately $836K in sales, while Office Supplies recorded the highest order frequency.
+
+Recommendation: Explore cross-selling opportunities by pairing frequently purchased office supplies with higher-value technology and furniture products.
+
+3. Customer Segment Performance
+
+Finding: Consumer customers contributed 50.79% of total sales, followed by Corporate at 30.44% and Home Office at 18.78%.
+
+Recommendation: Maintain targeted engagement for Consumer customers while exploring bulk-order discounts and tailored purchasing packages for Corporate customers.
+
+4. Geographical Performance
+
+Finding: Sales were concentrated in the West and East regions. New York City, Los Angeles, Philadelphia, San Francisco and Seattle were among the leading cities.
+
+Recommendation: Investigate the factors driving performance in leading regions and introduce targeted campaigns to improve market penetration in comparatively weaker regions.
+
+5. Quarterly Sales and Shipping
+
+Finding: Sales declined slightly in Q2 before increasing through Q3 and reaching their highest level in Q4. Standard Class accounted for 59.79% of shipping orders.
+
+Recommendation: Strengthen inventory planning ahead of Q4, introduce targeted Q2 promotions and investigate opportunities to optimise Standard Class shipping arrangements.
+
+Business Value
+
+The analysis provides insights into customer retention, product performance, geographical sales distribution and purchasing trends. These findings can support decisions around customer engagement, product bundling, regional marketing, inventory planning and shipping optimisation.
+
+Project Deliverables
+
+- Interactive Power BI sales and customer analytics dashboard.
+- Sales performance analysis report.
+- Key business insights and recommendations.
