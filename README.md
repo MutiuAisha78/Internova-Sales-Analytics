@@ -13,15 +13,16 @@ Tools Used
 
 Key Performance Indicators
 
-Metric| Result
-Total Sales| $2.26M
-Total Orders| 5K
-Average Order Value| $459.48
-Total Items Sold| 10K
-Total Customers| 793
-Repeat Customers| 780
-Repeat Customer Rate| 98.36%
-Average Sales per Customer| $2,850
+| KPI | Result |
+|---|---:|
+| Total Sales | $2.26M |
+| Total Orders | 5,000 |
+| Average Order Value | $459.48 |
+| Items Sold | 10,000 |
+| Total Customers | 793 |
+| Repeat Customers | 780 |
+| Repeat Customer Rate | 98.36% |
+| Average Sales per Customer | $2,850 |
 
 Dashboard Overview
 
