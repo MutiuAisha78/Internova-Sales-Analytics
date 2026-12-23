@@ -54,13 +54,13 @@ Key Findings and Business Recommendations
 
 Finding: 780 out of 793 customers were repeat buyers, representing a 98.36% repeat-customer rate.
 
-Recommendation: Strengthen customer retention through tiered loyalty programmes, personalised promotions and referral incentives. Use product bundling and cross-selling to increase average order value.
+Recommendation: Examine repeat-purchase frequency, customer spending patterns and purchasing intervals to understand what drives customer retention. Use these insights to identify opportunities to increase average order value through targeted promotions and relevant product recommendations.
 
 2. Product Category Performance
 
 Finding: Technology generated approximately $836K in sales, while Office Supplies recorded the highest order frequency.
 
-Recommendation: Explore cross-selling opportunities by pairing frequently purchased office supplies with higher-value technology and furniture products.
+Recommendation: Investigate purchasing patterns across product categories to identify potential cross-selling opportunities. Consider targeted product recommendations and bundles that could encourage customers to purchase complementary products.
 
 3. Customer Segment Performance
 
@@ -78,7 +78,7 @@ Recommendation: Investigate the factors driving performance in leading regions a
 
 Finding: Sales declined slightly in Q2 before increasing through Q3 and reaching their highest level in Q4. Standard Class accounted for 59.79% of shipping orders.
 
-Recommendation: Strengthen inventory planning ahead of Q4, introduce targeted Q2 promotions and investigate opportunities to optimise Standard Class shipping arrangements.
+Recommendation: Strengthen inventory planning ahead of Q4 and explore targeted Q2 promotions. Further examine shipping costs and delivery performance across shipping classes to identify opportunities for operational improvement.
 
 Business Value
 
@@ -89,6 +89,7 @@ Project Deliverables
 - Interactive Power BI sales and customer analytics dashboard.
 - Sales performance analysis report.
 - Key business insights and recommendations.
+Project Deliverables
 
 
 ## Dashboard Preview
