@@ -1,15 +1,14 @@
 
 Internova Sales Analytics Dashboard
 
-Project Overview
-
-This project analyses Internova's sales performance and customer purchasing behaviour using Microsoft Power BI. The analysis examines revenue performance, product categories, customer segments, geographical distribution, purchasing patterns and shipping preferences to identify business trends and potential growth opportunities.
+Project overview 
+This project analyses Internova's sales performance and customer purchasing behaviour using Microsoft Power BI. The analysis examines revenue performance, product categories, customer segments, geographical distribution, purchasing patterns and shipping preferences to identify business trends, evaluate performance and develop actionable recommendations to support business decisions.
 
 Tools Used
 
-- Microsoft Power BI: Data visualisation, dashboard development and performance reporting.
+- Microsoft Power BI: Data visualisation, interactive dashboard development and performance reporting.
 - Power Query: Data cleaning and transformation.
-- DAX: Calculated measures and key performance indicators (KPIs).
+- DAX: Creation of calculated measures and key performance indicators (KPIs).
 
 Key Performance Indicators
 
@@ -89,8 +88,6 @@ Project Deliverables
 - Interactive Power BI sales and customer analytics dashboard.
 - Sales performance analysis report.
 - Key business insights and recommendations.
-Project Deliverables
-
 
 ## Dashboard Preview
 
