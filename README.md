@@ -92,7 +92,7 @@ Project Deliverables
 ## Dashboard Preview
 
 ### Sales Analytics Dashboard
-![Sales Analytics Dashboard](Sales_Analytics.png)
+![Sales Analytics Dashboard](Sales_Analytics.jpg)
 
 ### Customer Analytics Dashboard
-![Customer Analytics Dashboard](Customer_Analytics.png)
+![Customer Analytics Dashboard](Customer_Analytics.jpg)
