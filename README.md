@@ -89,3 +89,12 @@ Project Deliverables
 - Interactive Power BI sales and customer analytics dashboard.
 - Sales performance analysis report.
 - Key business insights and recommendations.
+
+
+## Dashboard Preview
+
+### Sales Analytics Dashboard
+![Sales Analytics Dashboard](Sales_Analytics.png)
+
+### Customer Analytics Dashboard
+![Customer Analytics Dashboard](Customer_Analytics.png)
